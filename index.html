@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MS DIGITAL POINT — free online photo, PDF and cyber cafe tools.">
+  <title>MS DIGITAL POINT | Digital Tools Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">MS</span><span>MS DIGITAL <b>POINT</b></span></a>
+    <nav><a href="#tools">Tools</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <a class="nav-cta" href="#tools">Open Tools <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> YOUR DIGITAL WORKSPACE</div>
+        <h1>Everyday digital work,<br><em>made simpler.</em></h1>
+        <p>Photo, PDF and document tools for cyber cafes, CSC operators and everyday users — all in one place.</p>
+        <div class="hero-actions"><a class="primary" href="#tools">Explore all tools <span>→</span></a><a class="secondary" href="#about">Learn more</a></div>
+        <div class="trust"><span>✓</span> Easy to use <span>✓</span> Works in your browser</div>
+      </div>
+      <div class="hero-art" aria-label="Digital tools illustration">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="dash-card card-a"><span class="mini-icon blue">▧</span><div><b>Photo Studio</b><small>Resize & prepare</small></div><strong>↗</strong></div>
+        <div class="dash-card card-b"><span class="mini-icon pink">▤</span><div><b>PDF Tools</b><small>Convert & manage</small></div><strong>↗</strong></div>
+        <div class="screen"><div class="screen-head"><span></span><span></span><span></span><b>MS DIGITAL POINT</b></div><div class="screen-body"><div class="screen-title">Your tools, one place.</div><div class="screen-grid"><i>▧</i><i>▤</i><i>▣</i><i>⌁</i></div><div class="screen-line"></div><div class="screen-line short"></div></div></div>
+      </div>
+    </section>
+
+    <section class="stats"><div><b>01</b><span>Simple workspace</span></div><div><b>02</b><span>Useful daily tools</span></div><div><b>03</b><span>Mobile friendly</span></div></section>
+
+    <section class="tools-section" id="tools">
+      <div class="section-heading"><div><div class="eyebrow">THE TOOLBOX</div><h2>What do you need <em>to do today?</em></h2></div><p>Choose a tool to get started. More tools can be added as your website grows.</p></div>
+      <div class="tool-grid">
+        <button class="tool-card" data-tool="resize"><span class="tool-icon blue">▧</span><b>Photo Resizer</b><small>Resize an image by width and height.</small><span class="card-link">Open tool ↗</span></button>
+        <button class="tool-card" data-tool="compress"><span class="tool-icon violet">◉</span><b>Image Compressor</b><small>Reduce JPG or PNG image file size.</small><span class="card-link">Open tool ↗</span></button>
+        <button class="tool-card" data-tool="passport"><span class="tool-icon pink">▣</span><b>Passport Photo Sheet</b><small>Prepare multiple copies on a print sheet.</small><span class="card-link">Open tool ↗</span></button>
+        <button class="tool-card" data-tool="pdf"><span class="tool-icon orange">▤</span><b>Image to PDF</b><small>Make a PDF from your selected image.</small><span class="card-link">Open tool ↗</span></button>
+        <button class="tool-card" data-tool="card"><span class="tool-icon green">▣</span><b>Card Crop</b><small>Crop card images to standard ID-card proportions.</small><span class="card-link">Open tool ↗</span></button>
+        <button class="tool-card coming"><span class="tool-icon green">▥</span><b>Signature Resizer</b><small>Signature size presets and export.</small><span class="card-link">Coming next</span></button>
+        <button class="tool-card coming"><span class="tool-icon blue">▦</span><b>PVC Card Maker</b><small>Front and back card layout.</small><span class="card-link">Coming next</span></button>
+        <button class="tool-card coming"><span class="tool-icon violet">▤</span><b>PDF Compressor</b><small>Reduce PDF file size.</small><span class="card-link">Coming next</span></button>
+        <button class="tool-card coming"><span class="tool-icon pink">⌗</span><b>Document Scanner</b><small>Crop and clean document photos.</small><span class="card-link">Coming next</span></button>
+      </div>
+    </section>
+
+    <section class="workspace" id="workspace" hidden>
+      <div class="workspace-head"><div><div class="eyebrow">WORKSPACE</div><h2 id="tool-title">Photo Resizer</h2></div><button class="close-btn" id="close-tool">✕ Close</button></div>
+      <div class="work-panel">
+        <div class="upload-area" id="drop-area"><div class="upload-symbol">↑</div><b>Choose an image to get started</b><p>JPG, PNG or WebP · Image stays in your browser</p><label class="file-button">Choose image<input id="file-input" type="file" accept="image/*"></label><div id="file-name"></div></div>
+        <div class="preview-area"><div class="preview-label">PREVIEW</div><canvas id="preview" width="600" height="400"></canvas><p id="status">Your preview will appear here.</p></div>
+        <div class="controls" id="controls" hidden>
+          <label>Width (px)<input type="number" id="width" min="1" max="10000" value="300"></label>
+          <label>Height (px)<input type="number" id="height" min="1" max="10000" value="300"></label>
+          <label id="quality-wrap">Quality <output id="quality-value">80%</output><input type="range" id="quality" min="10" max="100" value="80"></label>
+          <label id="copies-wrap" hidden>Copies<input type="number" id="copies" min="1" max="30" value="6"></label>
+          <button class="primary full" id="process">Process image</button>
+          <button class="secondary full" id="download" disabled>Download result</button>
+          <button class="text-button full" id="reset">Reset image</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about"><div class="about-mark">MS<span>.</span></div><div><div class="eyebrow">ABOUT THE PLATFORM</div><h2>Built for everyday <em>digital services.</em></h2><p>MS DIGITAL POINT brings practical photo and document utilities together in a clean, easy-to-use workspace. This starter version processes supported images locally in your browser.</p></div></section>
+  </main>
+
+  <footer id="contact"><div class="brand"><span class="brand-mark">MS</span><span>MS DIGITAL <b>POINT</b></span></div><p>BAHADURPUR, BHAGWANGOLA, MURSHIDABAD, WEST BENGAL</p><small>© <span id="year"></span> MS DIGITAL POINT. All rights reserved.</small></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
